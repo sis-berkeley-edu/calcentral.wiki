@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "EditorConfig.editorconfig",
+    "esbenp.prettier-vscode",
+    "shd101wyy.markdown-preview-enhanced",
+    "DavidAnson.vscode-markdownlint",
+    "formulahendry.auto-close-tag",
+    "formulahendry.auto-rename-tag",
+    "wayou.vscode-todo-highlight"
+  ]
+}
