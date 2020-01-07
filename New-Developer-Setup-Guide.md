@@ -23,25 +23,6 @@ You have two options to install Xcode.
 [register an apple id]: https://appleid.apple.com/account#!&page=create
 [apple developer downloads]: https://developer.apple.com/downloads/
 
-# Install Xcode Command Line Tools
-
-In the latest version of Xcode, the command line tools are distributed as a
-separate package. These are needed for RVM to properly build new Ruby versions.
-
-1. Open Xcode, and open the Preferences window (⌘+,).
-1. Switch to the 'Downloads' tab.
-1. Click the download button to the right of "Command Line Tools".
-
-![download command line xcode tools](assets/new-dev-setup/xcode-cmdline-tools-download.png)
-
-This may have changed if you're using OS X Mavericks or a newer version of
-X-Code. If you do not see the Command Line Tools option for download, continue
-with the Homebrew installation and you should be prompted with a dialog box
-after installing Homebrew that provides the option to download the command line
-tools:
-
-![install xcode select comment line tool](assets/new-dev-setup/xcode-select-command-install.png)
-
 # Install Homebrew
 
 You can use the following shell command in your Terminal to download and execute
